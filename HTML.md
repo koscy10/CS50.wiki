@@ -6,3 +6,44 @@ Alors regardons  cette page une ligne à la fois ..
 Nous allons utiliser MVCD
 
 
+
+<!DOCKTYPE html>
+<html>
+    <head>
+        <title>Hello!</title>
+
+    </head>
+    <body>
+        Hello, world!
+    </body>
+</html>
+
+![image](https://github.com/user-attachments/assets/f3e0063b-6beb-4b74-ac3f-d688f1d812c3)
+
+
+On peut ajouter quelque information concernant l'attribut exemple la langue par exemple
+
+<html>
+<body>
+<!--StartFragment-->
+<!DOCKTYPE html>
+--
+  | <html lang="fr"
+  | <head>
+  | <title>Hello!</title>
+  |  
+  | </head>
+  | <body>
+  | Hello, world!
+  | </body>
+  | </html>
+  |  
+  |  
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+![image](https://github.com/user-attachments/assets/35f0cdf3-3b3a-4781-bfa0-0b28d912aff8)
+
